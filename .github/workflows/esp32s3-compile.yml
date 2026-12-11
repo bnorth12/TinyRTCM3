@@ -7,7 +7,20 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
+  compile-check-tests:
+    # Unit tests for scripts/esp32s3_compile_check.py with canned pio output.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests for the compile-check pass/fail rules
+        run: python -m unittest discover -s scripts -p "test_*.py" -v
   esp32s3-compile:
     runs-on: ubuntu-latest
     steps:
