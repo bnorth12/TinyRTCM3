@@ -37,3 +37,9 @@ jobs:
             src/TinyRtcmCodec.cpp \
             test/host/test_bitbuffer_codec.cpp
           ./build_bitbuffer_codec
+  no-bom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: No tracked file starts with a UTF-8 BOM
+        run: python3 scripts/check_no_bom.py
