@@ -1,0 +1,41 @@
+name: esp32s3-compile
+
+# Compiles and links the library plus examples/SelfTest for ESP32-S3 with the
+# platform pinned in platformio.ini (espressif32@6.13.0). No flashing.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  compile-check-tests:
+    # Unit tests for scripts/esp32s3_compile_check.py with canned pio output.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests for the compile-check pass/fail rules
+        run: python -m unittest discover -s scripts -p "test_*.py" -v
+  esp32s3-compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache PlatformIO platforms and packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.platformio
+          key: pio-espressif32-6.13.0-${{ hashFiles('platformio.ini') }}
+      - name: Install PlatformIO Core
+        run: python -m pip install platformio==6.2.0
+      - name: Compile and link for esp32s3 (pio ci, examples/SelfTest)
+        run: python scripts/esp32s3_compile_check.py
+      - name: Check -std=gnu++17 is the last -std flag on library sources
+        run: python scripts/esp32s3_compile_check.py --check-std

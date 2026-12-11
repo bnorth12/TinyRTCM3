@@ -26,6 +26,10 @@ void fail(VerifyReport* r, VerifyLogFn log, void* user, const char* msg) {
   ++r->failed;
   emit(log, user, msg);
 }
+// Counterpart of pass()/fail(); kept for tests that report a skip, currently unused.
+#if defined(__GNUC__)
+__attribute__((unused))
+#endif
 void skip(VerifyReport* r, VerifyLogFn log, void* user, const char* msg) {
   ++r->skipped;
   emit(log, user, msg);
