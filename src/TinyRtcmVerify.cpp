@@ -402,7 +402,10 @@ int runSelfTests(VerifyReport* report, VerifyLogFn log, void* user) {
     ok = ok && qp.push(f5, n5, 1005) && qp.push(f5, n5, 1005) && qp.count() == 1;
     ok = ok && qp.drops().byReplacedProtected == 1 && !qp.unhealthy();
     ok = ok && !qp.push(a, 80, 1077) && qp.drops().byOversize >= 1;
-    qp.setConfig(FrameQueueConfig{4, 2});
+    FrameQueueConfig fqCfg;
+    fqCfg.windowN = 4;
+    fqCfg.dropThreshold = 2;
+    qp.setConfig(fqCfg);
     ok = ok && !qp.unhealthy();
     qp.push(a, 80, 1077);
     qp.push(a, 0, 1077);
