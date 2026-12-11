@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Query LC29H identity and backfill raw/*/run.json metadata."""
 from __future__ import annotations
 

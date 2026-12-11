@@ -1,4 +1,4 @@
-﻿#######################################
+#######################################
 # Syntax Coloring Map for TinyRTCM3
 # v0.6: FrameQueue, per-type stats, Onocoy coverage, decode mask, 1230
 #######################################

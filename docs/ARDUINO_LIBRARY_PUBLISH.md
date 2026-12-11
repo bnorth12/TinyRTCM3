@@ -1,4 +1,4 @@
-﻿# Arduino Library Manager publish (TinyRTCM3)
+# Arduino Library Manager publish (TinyRTCM3)
 
 **Authorizer:** RTK GNSS. **Executor:** Grok Build (evidence + packaging); publish PR to registry is human/authorizer gated.
 

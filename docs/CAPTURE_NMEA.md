@@ -1,4 +1,4 @@
-﻿# NMEA / PQTM capture plan (discrete, LC29H family)
+# NMEA / PQTM capture plan (discrete, LC29H family)
 
 **Separate from RTCM goldens.** One talker (or one PQTM message) per file.
 **Current hardware focus:** LC29H(**EA**) on the live COM port. DA/BS later.
