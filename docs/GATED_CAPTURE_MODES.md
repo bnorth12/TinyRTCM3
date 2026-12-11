@@ -1,4 +1,4 @@
-﻿# Gated capture modes — plan (LC29H family)
+# Gated capture modes — plan (LC29H family)
 
 This document plans **mode-specific** captures for messages that returned EMPTY
 when only `PQTMCFGMSGRATE` was toggled. Same idea applies to some **binary RTCM**

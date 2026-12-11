@@ -1,4 +1,4 @@
-﻿#include <Arduino.h>
+#include <Arduino.h>
 #include <TinyRTCM3.h>
 
 using namespace tinyrtcm3;

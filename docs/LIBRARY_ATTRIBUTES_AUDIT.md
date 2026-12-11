@@ -1,4 +1,4 @@
-﻿# TinyRTCM3 — library attributes / publish readiness audit
+# TinyRTCM3 — library attributes / publish readiness audit
 
 Package version is **0.6.0** as of 2026-11-02. The table below is the 2026-09-18 v0.5 audit and is historical.
 

@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Rewrite 1005/1006 ARP (+ station id) to published dummy; neutralize 1033.
 
 v0.1 behavior:

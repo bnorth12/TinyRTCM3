@@ -1,4 +1,4 @@
-﻿# RTCM binary evaluation (offline) — 2026-09-18
+# RTCM binary evaluation (offline) — 2026-09-18
 
 Source: `raw/*/` captures on LC29H(EA). CRC-24Q scanned; report JSON: `raw/_rtcm_eval_report.json`.
 

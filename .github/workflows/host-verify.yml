@@ -1,4 +1,4 @@
-﻿name: host-verify
+name: host-verify
 
 on:
   push:

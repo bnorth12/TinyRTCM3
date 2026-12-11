@@ -1,4 +1,4 @@
-﻿#include <cstdio>
+#include <cstdio>
 #include "TinyRtcmVerify.h"
 
 using namespace tinyrtcm3;
